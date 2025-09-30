@@ -1,0 +1,30 @@
+<suite name="Loan Department" parallel="tests" thread-count="6">
+	<listeners>
+		<listener class-name="test.Listeners"/>
+	</listeners>
+  <test name="Personal Loan">
+	 <parameter name="URL" value="carLoan.com"/>
+    <classes>
+      <class name="test.day1">
+         <methods>
+          <include name="Demo"/>
+        </methods>
+        </class>
+      <class name="test.day2"/>
+      <class name="test.day4"/>
+    </classes>
+  </test> <!-- Test -->
+
+  <test name="Car Loan">
+	  <parameter name="URL" value="carLoan.com"/>
+	  <parameter name="APIKey/usrname" value="123456"/>
+    <classes>
+      <class name="test.day3">
+        <methods>
+          <exclude name="API.*"/>
+        </methods>
+      </class>
+    </classes>
+  </test>
+
+</suite> <!-- Suite -->
