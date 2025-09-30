@@ -28,7 +28,6 @@
 	</classpathentry>
 	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17">
 		<attributes>
-			<attribute name="module" value="true"/>
 			<attribute name="maven.pomderived" value="true"/>
 		</attributes>
 	</classpathentry>
@@ -38,15 +37,6 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="/gDriveQOAutomation"/>
-	<classpathentry kind="lib" path="/home/charushilabhosale/.m2/repository/io/github/bonigarcia/webdrivermanager/6.0.0/webdrivermanager-6.0.0.jar" sourcepath="/home/charushilabhosale/.m2/repository/io/github/bonigarcia/webdrivermanager/6.0.0/webdrivermanager-6.0.0-sources.jar">
-		<attributes>
-			<attribute name="maven.pomderived" value="true"/>
-			<attribute name="maven.groupId" value="io.github.bonigarcia"/>
-			<attribute name="maven.artifactId" value="webdrivermanager"/>
-			<attribute name="maven.version" value="6.0.0"/>
-			<attribute name="maven.scope" value="compile"/>
-		</attributes>
-	</classpathentry>
 	<classpathentry kind="lib" path="/home/charushilabhosale/eclipse-workspace/SwagLabs/webdrivermanager-6.1.0.jar"/>
 	<classpathentry kind="lib" path="/home/charushilabhosale/eclipse-workspace/SwagLabs/selenium-java-4.32.0.jar"/>
 	<classpathentry kind="output" path="target/classes"/>
